@@ -53,8 +53,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=katsuotz&show_icons=true&hide_border=true&count_private=false&include_all_commits=true&theme=tokyonight&bg_color=1a1b27" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=katsuotz&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=1a1b27" alt="Top languages"/>
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=katsuotz&theme=dark&bg_color=1a1b27" alt="GitHub stats"/>
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=katsuotz&theme=dark&bg_color=1a1b27" alt="Most used languages"/>
 </p>
 
 ---

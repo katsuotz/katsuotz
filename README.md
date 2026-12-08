@@ -63,12 +63,12 @@
 
 | Project | What it is |
 | --- | --- |
-| **[portfolio](https://github.com/katsuotz/portfolio)** | My personal site — built with TypeScript |
-| **[cv-workbench](https://github.com/katsuotz/cv-workbench)** | A résumé/CV workbench written in Rust |
-| **[jejak-app](https://github.com/katsuotz/jejak-app)** | A Svelte app for tracking your trail |
+| **[portfolio](https://github.com/katsuotz/portfolio)** | My personal site — Next.js 16, React 19, Tailwind CSS 4 |
+| **[cv-workbench](https://github.com/katsuotz/cv-workbench)** | Professional CV generator — SvelteKit + Rust/Axum, LaTeX PDF compilation |
+| **[jejak-app](https://github.com/katsuotz/jejak-app)** | Mobile-first SvelteKit PWA that helps runners improve their cadence |
 | **[DisableDefenderW11](https://github.com/katsuotz/DisableDefenderW11)** | Interactive PowerShell TUI to disable & restore Microsoft Defender on Windows 10/11 |
 | **[skip-api](https://github.com/katsuotz/skip-api)** | Go API service |
-| **[darkscribe-next](https://github.com/katsuotz/darkscribe-next)** | Next.js TypeScript project |
+| **[stellarbase](https://github.com/katsuotz/stellarbase)** | E-commerce store in vanilla JavaScript |
 
 <p align="center">
   <i>⭐️ From <a href="https://github.com/katsuotz">katsuotz</a> — thanks for stopping by!</i>

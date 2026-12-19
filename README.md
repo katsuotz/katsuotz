@@ -63,7 +63,7 @@
 
 | Project | What it is |
 | --- | --- |
-| **[orca-workspace-changes](https://github.com/katsuotz/orca-workspace-changes)** | Orca plugin for reviewing Git changes across repositories, with full-size diffs and hunk staging |
+| **[Pod Control](https://github.com/katsuotz/pod-control)** | Git for Orca. Review code and image diffs, stage individual lines, and explore commit history across repositories. |
 | **[portfolio](https://github.com/katsuotz/portfolio)** | My personal site — Next.js 16, React 19, Tailwind CSS 4 |
 | **[cv-workbench](https://github.com/katsuotz/cv-workbench)** | Professional CV generator — SvelteKit + Rust/Axum, LaTeX PDF compilation |
 | **[jejak-app](https://github.com/katsuotz/jejak-app)** | Mobile-first SvelteKit PWA that helps runners improve their cadence |

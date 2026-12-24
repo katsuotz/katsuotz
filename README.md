@@ -63,6 +63,7 @@
 
 | Project | What it is |
 | --- | --- |
+| **[Simple Model Picker](https://github.com/katsuotz/simple-model-picker)** | Choose a model and reasoning effort in Oh My Pi with a numbered, Codex-style menu. |
 | **[Pod Control](https://github.com/katsuotz/pod-control)** | Git for Orca. Review code and image diffs, stage individual lines, and explore commit history across repositories. |
 | **[portfolio](https://github.com/katsuotz/portfolio)** | My personal site — Next.js 16, React 19, Tailwind CSS 4 |
 | **[cv-workbench](https://github.com/katsuotz/cv-workbench)** | Professional CV generator — SvelteKit + Rust/Axum, LaTeX PDF compilation |

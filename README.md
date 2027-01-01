@@ -1,4 +1,4 @@
-### `katsuotz@dev:~$ whoami`
+![katsuotz@dev:~$ whoami](./whoami.svg)
 
 **Irfan Fakhri** · Software engineer at Shieldbase · [katsuotz.com](https://katsuotz.com)
 

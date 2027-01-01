@@ -13,6 +13,7 @@ I like building tools for the little things I do all day, like switching models 
 
 ## Other side projects
 
+- [DisableDefenderW11](https://github.com/katsuotz/DisableDefenderW11) — An interactive PowerShell CLI to disable (and restore) Microsoft Defender on Windows 10/11.
 - [Jejak](https://github.com/katsuotz/jejak-app) — A mobile web app for runners working on their cadence.
 - [CV Workbench](https://github.com/katsuotz/cv-workbench) — Build a CV in the browser and export a PDF typeset with LaTeX.
 - [Stellarbase](https://github.com/katsuotz/stellarbase) — An online store built with plain JavaScript.

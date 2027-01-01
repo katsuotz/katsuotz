@@ -1,16 +1,28 @@
-I’m a software engineer at Shieldbase. I’ve spent over seven years building web products and represented Indonesia at WorldSkills.
+### `katsuotz@dev:~$ whoami`
 
-I built [Pod Control](https://github.com/katsuotz/pod-control) so I could review changes and stage individual lines across repositories without leaving Orca. With [Simple Model Picker](https://github.com/katsuotz/simple-model-picker), I can switch models and set reasoning effort by number in Oh My Pi.
+**Irfan Fakhri** · Software engineer at Shieldbase · [katsuotz.com](https://katsuotz.com)
 
-**Stack:** TypeScript, Svelte, Vue, React, Node.js, Go, Rust, PostgreSQL.\
-**Tools:** Git, Docker, Kubernetes, PowerShell, Orca, Oh My Pi.
+I’ve spent 7+ years building web products and represented Indonesia at WorldSkills.
 
-## Other side projects
+### `~/projects`
 
-- [DisableDefenderW11](https://github.com/katsuotz/DisableDefenderW11) — An interactive PowerShell CLI to disable (and restore) Microsoft Defender on Windows 10/11.
-- [Jejak](https://github.com/katsuotz/jejak-app) — A mobile web app for runners working on their cadence.
-- [CV Workbench](https://github.com/katsuotz/cv-workbench) — Build a CV in the browser and export a PDF typeset with LaTeX.
-- [Stellarbase](https://github.com/katsuotz/stellarbase) — An online store built with plain JavaScript.
-- [Portfolio source](https://github.com/katsuotz/portfolio) — My personal site, built with Next.js.
+| Project | What it does |
+| :--- | :--- |
+| [Pod Control](https://github.com/katsuotz/pod-control) | Review diffs and stage individual lines across Git repositories in Orca. |
+| [Simple Model Picker](https://github.com/katsuotz/simple-model-picker) | Switch models and set reasoning effort by number in Oh My Pi. |
+| [CV Workbench](https://github.com/katsuotz/cv-workbench) | Write a CV in the browser and export a LaTeX PDF. |
+| [Jejak](https://github.com/katsuotz/jejak-app) | Help runners improve their cadence. |
+| [Stellarbase](https://github.com/katsuotz/stellarbase) | An online store built with plain JavaScript. |
+| [DisableDefenderW11](https://github.com/katsuotz/DisableDefenderW11) | A PowerShell utility for Microsoft Defender on Windows 10 and 11. |
+| [Portfolio source](https://github.com/katsuotz/portfolio) | The Next.js code behind my personal site. |
 
-[katsuotz.com](https://katsuotz.com)
+### `~/.config/stack.yml`
+
+```yaml
+languages: TypeScript, Go, Rust
+frontend:  React, Svelte, Vue
+backend:   Node.js, PostgreSQL
+tools:     Git, Docker, Kubernetes
+shell:     PowerShell
+ai:        Orca, Oh My Pi
+```

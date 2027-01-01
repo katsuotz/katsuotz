@@ -1,18 +1,9 @@
-# Irfan Fakhri
+I’m a software engineer at Shieldbase. I’ve spent over seven years building web products and represented Indonesia at WorldSkills.
 
-I’m a full-stack engineer at Shieldbase. I’ve spent 7+ years building web products and represented Indonesia at WorldSkills.
-
-I like building tools for the little things I do all day, like switching models or staging a few lines of code.
+I built [Pod Control](https://github.com/katsuotz/pod-control) so I could review changes and stage individual lines across repositories without leaving Orca. With [Simple Model Picker](https://github.com/katsuotz/simple-model-picker), I can switch models and set reasoning effort by number in Oh My Pi.
 
 **Stack:** TypeScript, Svelte, Vue, React, Node.js, Go, Rust, PostgreSQL.\
 **Tools:** Git, Docker, Kubernetes, PowerShell, Orca, Oh My Pi.
-
-[katsuotz.com](https://katsuotz.com)
-
-## Developer tools
-
-- [Pod Control](https://github.com/katsuotz/pod-control) — Review diffs and stage individual lines across repositories in Orca.
-- [Simple Model Picker](https://github.com/katsuotz/simple-model-picker) — Choose a model and reasoning effort by number in Oh My Pi.
 
 ## Other side projects
 
@@ -20,4 +11,6 @@ I like building tools for the little things I do all day, like switching models 
 - [Jejak](https://github.com/katsuotz/jejak-app) — A mobile web app for runners working on their cadence.
 - [CV Workbench](https://github.com/katsuotz/cv-workbench) — Build a CV in the browser and export a PDF typeset with LaTeX.
 - [Stellarbase](https://github.com/katsuotz/stellarbase) — An online store built with plain JavaScript.
-- [Portfolio](https://github.com/katsuotz/portfolio) — The Next.js source for my personal site.
+- [Portfolio source](https://github.com/katsuotz/portfolio) — My personal site, built with Next.js.
+
+[katsuotz.com](https://katsuotz.com)

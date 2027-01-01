@@ -25,3 +25,11 @@ backend:   Node.js, PostgreSQL
 tools:     Git, Docker, Kubernetes
 ai:        Orca, Oh My Pi
 ```
+
+### `~/ai-setup`
+
+I use Orca over Tailscale to work on my Windows PC from my laptop or phone.
+
+[![Orca runs Oh My Pi on my PC. Fast Context searches code, Local RAG searches my Second Brain, and Jev helps compare fixes. I use local and cloud models and test changes in the browser and on Windows.](./ai-setup.svg)](https://katsuotz.com/log/2026/my-ai-setup)
+
+[From bug report to tested fix →](https://katsuotz.com/log/2026/my-ai-setup#work)

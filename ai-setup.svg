@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="244" viewBox="0 0 540 244" role="img" aria-labelledby="title desc">
+  <title id="title">My coding setup on Windows</title>
+  <desc id="desc">Orca hosts Oh My Pi. Its tools search source code and notes, compare technical options, run models and check changes.</desc>
+  <style>
+    text { font: 17px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #1f2328 }
+    .root { fill: #116329; font-weight: bold }
+    .label { fill: #0550ae; font-weight: bold }
+    path { fill: none; stroke: #59636e; stroke-width: 1.5 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc }
+      .root { fill: #7ee787 }
+      .label { fill: #79c0ff }
+      path { stroke: #9198a1 }
+    }
+  </style>
+  <text x="4" y="22" class="root">Orca</text>
+  <path d="M57 16h38m-6-6 6 6-6 6"/>
+  <text x="108" y="22" class="root">Oh My Pi</text>
+  <path d="M14 34v189h24M14 53h24M14 87h24M14 121h24M14 155h24M14 189h24"/>
+  <text x="50" y="59" class="label">Fast Context</text>
+  <text x="50" y="93" class="label">Local RAG</text>
+  <text x="50" y="127" class="label">Jev Router</text>
+  <text x="50" y="161" class="label">Local LLM</text>
+  <text x="50" y="195" class="label">Cloud LLMs</text>
+  <text x="50" y="229" class="label">UI checks</text>
+  <text x="218" y="59">Code search with LateOn-Code</text>
+  <text x="218" y="93">Notes from my Second Brain</text>
+  <text x="218" y="127">Local rules, optional advice</text>
+  <text x="218" y="161">Qwen4 via Strata</text>
+  <text x="218" y="195">Coding and review</text>
+  <text x="218" y="229">BrowserOS neo + NexusWindows</text>
+</svg>

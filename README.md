@@ -23,6 +23,5 @@ languages: TypeScript, Go, Rust
 frontend:  React, Svelte, Vue
 backend:   Node.js, PostgreSQL
 tools:     Git, Docker, Kubernetes
-shell:     PowerShell
 ai:        Orca, Oh My Pi
 ```

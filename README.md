@@ -4,7 +4,8 @@ I’m a full-stack engineer at Shieldbase. I’ve spent 7+ years building web pr
 
 I like building tools for the little things I do all day, like switching models or staging a few lines of code.
 
-**Stack:** TypeScript, Svelte, Vue, React, Node.js, Go, Rust, PostgreSQL.
+**Stack:** TypeScript, Svelte, Vue, React, Node.js, Go, Rust, PostgreSQL.\
+**Tools:** Git, Docker, Kubernetes, PowerShell, Orca, Oh My Pi.
 
 [katsuotz.com](https://katsuotz.com)
 
